@@ -1,6 +1,6 @@
 # Alexandros Phardis
 
-I study math and statistics at UofT. I'm interested in probabilistic modelling, causal inference, and computational statistics.
+I study math and statistics at UofT. I'm interested in statistical modelling, causal inference, and numerical analysis.
 
 [Website](https://alexpha45.github.io/) · [LinkedIn](https://www.linkedin.com/in/alexandros-phardis-b51478344/) · [Email](mailto:alexandros.phardis@mail.utoronto.ca)
 
