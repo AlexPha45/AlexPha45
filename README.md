@@ -35,4 +35,13 @@ I study applied mathematics at UofT. I'm interested in statistical modelling, nu
       <a href="https://github.com/AlexPha45/Numerical-Methods-in-Scientific-Computing">Code</a>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/AlexPha45/1983-kawasaki-overhaul#readme">1983 Kawasaki KZ440 D5 Overhaul</a></h3>
+      <a href="https://github.com/AlexPha45/1983-kawasaki-overhaul#readme"><img src="https://raw.githubusercontent.com/AlexPha45/1983-kawasaki-overhaul/main/assets/before.jpg" alt="Before the overhaul, with yellow stripes and a raised tail" width="48%"></a>
+      <a href="https://github.com/AlexPha45/1983-kawasaki-overhaul#readme"><img src="https://raw.githubusercontent.com/AlexPha45/1983-kawasaki-overhaul/main/assets/after.jpg" alt="After the overhaul, with a blue tank, brown saddle and silver engine" width="48%"></a>
+      <p>I took this belt-drive Kawasaki down to the bare frame, rebuilt the engine and rewired the bike. My workshop journal follows the overhaul from the first teardown to the first rides.</p>
+      <a href="https://github.com/AlexPha45/1983-kawasaki-overhaul#readme">Overhaul</a> · <a href="https://github.com/AlexPha45/1983-kawasaki-overhaul/tree/main/journal">Photo journal</a>
+    </td>
+  </tr>
 </table>
