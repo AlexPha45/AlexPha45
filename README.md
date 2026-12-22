@@ -2,7 +2,7 @@
 
 I study applied mathematics at UofT. I'm interested in statistical modelling, numerical methods and causal inference.
 
-[Website](https://alexpha45.github.io/) · [LinkedIn](https://www.linkedin.com/in/alexandros-phardis-b51478344/) · [Email](mailto:alexandros.phardis@mail.utoronto.ca)
+[Website](https://alexpha45.github.io/) · [LinkedIn](https://www.linkedin.com/in/alexandros-phardis) · [Email](mailto:alexandros.phardis@mail.utoronto.ca)
 
 ## Selected work
 
